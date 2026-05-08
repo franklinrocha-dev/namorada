@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasmin & Guilherme - Nossa História</title>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #050505; color: white; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        .gold-text { color: #d4af37; }
+        .glass { background: rgba(255, 255, 255, 0.03); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .massagem-section { border: 2px solid #d4af37; border-radius: 30px; padding: 40px; text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const App = () => {
+            return (
+                <div className="min-h-screen pb-20">
+                    {/* CABEÇALHO */}
+                    <header className="h-screen flex flex-col justify-center items-center text-center p-6 bg-stone-950">
+                        <h1 className="text-6xl md:text-8xl mb-4 gold-text">Yasmin & Guilherme</h1>
+                        <p className="text-xl italic opacity-70">Um dia especial planejado para você</p>
+                    </header>
+
+                    {/* SOBRE O CASAL */}
+                    <section className="max-w-6xl mx-auto px-6 py-20">
+                        <h2 className="text-4xl text-center mb-12 gold-text">Sobre o Casal</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div className="glass p-8 rounded-3xl">
+                                <h3 className="text-3xl mb-4">Yasmin</h3>
+                                <p className="text-gray-300 leading-relaxed mb-6">
+                                    A musa deste momento, dona do sorriso que ilumina nossos dias e do carinho que transforma tudo em especial.
+                                </p>
+                                <ul className="space-y-3 text-gray-400">
+                                    <li><i className="fas fa-heart text-[#d4af37] mr-3"></i> Ela é o amor da minha vida</li>
+                                    <li><i className="fas fa-star text-[#d4af37] mr-3"></i> Sempre me inspira a ser melhor</li>
+                                    <li><i className="fas fa-camera text-[#d4af37] mr-3"></i> Cada lembrança ao lado dela é mágica</li>
+                                </ul>
+                            </div>
+                            <div className="glass p-8 rounded-3xl">
+                                <h3 className="text-3xl mb-4">Guilherme</h3>
+                                <p className="text-gray-300 leading-relaxed mb-6">
+                                    O planejador dessa noite, que busca surpreender com carinho, detalhes e muito amor em cada momento.
+                                </p>
+                                <ul className="space-y-3 text-gray-400">
+                                    <li><i className="fas fa-utensils text-[#d4af37] mr-3"></i> Cuida de tudo com dedicação</li>
+                                    <li><i className="fas fa-film text-[#d4af37] mr-3"></i> Ama criar memórias inesquecíveis</li>
+                                    <li><i className="fas fa-music text-[#d4af37] mr-3"></i> Sempre pensa no toque perfeito</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* GALERIA DE FOTOS */}
+                    <section className="max-w-6xl mx-auto px-6 py-20">
+                        <h2 className="text-4xl text-center mb-12 gold-text">Nossas Memórias</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image.png" alt="Nossa foto 1" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Sempre ao seu lado</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image copy.png" alt="Nossa foto 2" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Momentos únicos</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image.png5.jpg" alt="Nossa foto 3" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">A mulher da minha vida</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image.png3.jpg" alt="Nossa foto 4" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Parceria eterna</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="20251207_170619.jpg" alt="Nossa foto 5" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Nossa alegria</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image (1).jpg" alt="Nossa foto 6" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Cada detalhe com você</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image (2).jpg" alt="Nossa foto 8" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Sábado especial</p>
+                            </div>
+
+                            <div className="glass p-4 rounded-xl">
+                                <img src="image (3).jpg" alt="Nossa foto 9" className="w-full h-80 object-cover rounded-lg mb-4" />
+                                <p className="text-center italic opacity-60 text-sm">Nossa jornada</p>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    {/* PROGRAMAÇÃO */}
+                    <section className="max-w-4xl mx-auto px-6 py-10">
+                        <div className="glass p-10 rounded-3xl">
+                            <h2 className="text-3xl mb-8 gold-text text-center font-bold">O Que Teremos Hoje:</h2>
+                            <ul className="space-y-6">
+                                <li className="flex items-center gap-4 text-xl">
+                                    <i className="fas fa-utensils gold-text"></i>
+                                    <span><strong>13:00</strong> - Almoço Especial (Frango, Purê e Coca Gelada)</span>
+                                </li>
+                                <li className="flex items-center gap-4 text-xl">
+                                    <i className="fas fa-film gold-text"></i>
+                                    <span><strong>17:30</strong> - Noite do Cinema VIP</span>
+                                </li>
+                                <li className="flex items-center gap-4 text-xl">
+                                    <i className="fas fa-spa gold-text"></i>
+                                    <span><strong>20:30</strong> - Sessão de Massagem Relaxante</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    {/* NOSSO COMPROMISSO */}
+                    <section className="max-w-6xl mx-auto px-6 py-20">
+                        <div className="glass p-10 rounded-3xl">
+                            <h2 className="text-4xl mb-6 gold-text text-center font-bold">Nosso Compromisso</h2>
+                            <p className="text-gray-300 leading-relaxed text-center mb-10">
+                                Esse momento é feito para celebrar o amor de Yasmin e Guilherme, com carinho, surpresa e gentileza em cada detalhe.
+                            </p>
+                            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div className="p-6 rounded-3xl border border-white/10 bg-white/5">
+                                    <h3 className="text-2xl font-bold mb-3 gold-text">Carinho</h3>
+                                    <p className="text-gray-300">Tudo pensado para que ela se sinta amada e cuidada.</p>
+                                </div>
+                                <div className="p-6 rounded-3xl border border-white/10 bg-white/5">
+                                    <h3 className="text-2xl font-bold mb-3 gold-text">Memórias</h3>
+                                    <p className="text-gray-300">Momentos registrados para nunca esquecer esse dia especial.</p>
+                                </div>
+                                <div className="p-6 rounded-3xl border border-white/10 bg-white/5">
+                                    <h3 className="text-2xl font-bold mb-3 gold-text">Surpresa</h3>
+                                    <p className="text-gray-300">Pequenos detalhes que transformam o dia em uma experiência VIP.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* SEÇÃO MASSAGEM */}
+                    <section className="max-w-4xl mx-auto px-6">
+                        <div className="massagem-section glass">
+                            <i className="fas fa-spa text-5xl mb-4 gold-text"></i>
+                            <h2 className="text-4xl mb-4 uppercase font-black tracking-widest">Vale Massagem VIP</h2>
+                            <p className="text-lg opacity-80 leading-relaxed">
+                                Para encerrar esse dia com chave de ouro, você terá uma noite 
+                                de massagem completa. Um momento especial para relaxar e sentir 
+                                todo o meu carinho por você.
+                            </p>
+                            <div className="mt-8 py-2 px-6 border border-[#d4af37] inline-block rounded-full gold-text font-bold uppercase tracking-widest">
+                                Voucher Ativo
+                            </div>
+                        </div>
+                    </section>
+
+                    <footer className="mt-20 text-center opacity-40">
+                        <p>Feito com ❤️ por Guilherme e Yasmin</p>
+                    </footer>
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
